@@ -1,0 +1,445 @@
+Hotel Name,City,Country,Type,Price per Night (USD),Rating,Amenities,Rooms Available
+Grand London Central,London,United Kingdom,Heritage,146,4.5,"Laundry, Airport Shuttle, WiFi, Room Service",10
+Hotel London Plaza,London,United Kingdom,Budget,65,3.8,"WiFi, Gym, Airport Shuttle, Parking, Room Service, Pool",18
+Grand London Comfort,London,United Kingdom,Boutique,145,4.7,"Parking, Pool, Airport Shuttle, WiFi, Restaurant, Gym, Bar",41
+Grand London Central,London,United Kingdom,Budget,79,4.8,"Restaurant, Room Service, Bar, Pool, Gym, Parking, Airport Shuttle",47
+Grand Paris View,Paris,France,Boutique,193,4.1,"Bar, WiFi, Spa, Airport Shuttle, Parking",25
+Le Paris Comfort,Paris,France,Business,130,4.1,"Gym, Restaurant, Laundry, Pool, Bar, Parking, Room Service",42
+Star Paris Oasis,Paris,France,Business,155,4.6,"Gym, Laundry, Airport Shuttle, Restaurant",9
+Palace Paris View,Paris,France,Business,160,4.5,"Parking, Restaurant, Bar, WiFi",23
+Royal Rome Suite,Rome,Italy,Business,123,4.3,"Restaurant, Parking, Spa, Pool",28
+City Rome Plaza,Rome,Italy,Budget,68,4.9,"Spa, WiFi, Laundry, Restaurant, Parking, Bar",36
+City Rome Elite,Rome,Italy,Luxury,265,4.3,"Spa, Parking, Laundry, Bar, Gym, Room Service, Airport Shuttle",33
+Park Rome Comfort,Rome,Italy,Resort,185,4.4,"Pool, WiFi, Spa, Parking",7
+Grand Berlin Plaza,Berlin,Germany,Boutique,185,4.6,"Spa, Room Service, Airport Shuttle, Pool, WiFi, Bar, Laundry",27
+Palace Berlin Suite,Berlin,Germany,Business,172,4.1,"Pool, Spa, Parking, Laundry, Restaurant, Room Service",13
+Royal Berlin Haven,Berlin,Germany,Business,146,3.6,"Pool, Spa, Gym, Parking",36
+Hotel Berlin Oasis,Berlin,Germany,Business,90,4.9,"Restaurant, Airport Shuttle, Room Service, Pool, Parking, Gym, Bar",8
+City Madrid Central,Madrid,Spain,Resort,302,4.9,"WiFi, Parking, Pool, Airport Shuttle, Room Service",9
+Grand Madrid Luxe,Madrid,Spain,Resort,328,4.4,"Laundry, Parking, Bar, Gym, Pool, Airport Shuttle, Room Service",21
+Royal Madrid Haven,Madrid,Spain,Business,99,4.4,"Pool, Parking, Spa, Restaurant",21
+Villa Madrid Comfort,Madrid,Spain,Budget,53,4.4,"Parking, Restaurant, Pool, Room Service",21
+Grand Prague Plaza,Prague,Czech Republic,Luxury,279,3.8,"Parking, Room Service, Restaurant, Airport Shuttle, WiFi, Bar",45
+Le Prague Central,Prague,Czech Republic,Business,106,3.7,"Parking, Airport Shuttle, WiFi, Room Service, Laundry, Pool, Bar",28
+City Prague Elite,Prague,Czech Republic,Resort,273,4.8,"Spa, Pool, Bar, Airport Shuttle, Restaurant",31
+Royal Prague Luxe,Prague,Czech Republic,Resort,225,4.7,"Spa, Restaurant, Gym, Airport Shuttle, Bar, WiFi, Laundry",7
+Hotel Amsterdam Luxe,Amsterdam,Netherlands,Business,119,4.5,"Bar, Restaurant, Pool, Airport Shuttle, Gym, Laundry, Spa",48
+Villa Amsterdam Central,Amsterdam,Netherlands,Resort,247,3.7,"Bar, Laundry, Airport Shuttle, Restaurant, Room Service, WiFi, Spa",41
+Le Amsterdam Central,Amsterdam,Netherlands,Budget,30,4.0,"Bar, Laundry, Pool, Parking",24
+Le Amsterdam Oasis,Amsterdam,Netherlands,Resort,321,3.8,"Gym, Restaurant, Airport Shuttle, Parking, WiFi, Laundry, Room Service",18
+Star Athens View,Athens,Greece,Business,146,4.3,"Pool, Restaurant, Bar, WiFi, Laundry",48
+Hotel Athens Luxe,Athens,Greece,Boutique,105,4.2,"Airport Shuttle, Room Service, Laundry, Pool, Parking",46
+The Athens Comfort,Athens,Greece,Heritage,238,3.6,"Pool, Room Service, Gym, Airport Shuttle, Spa",47
+City Athens View,Athens,Greece,Resort,388,4.1,"Gym, Room Service, Parking, Laundry, Pool, Airport Shuttle, Spa",45
+Le Lisbon Suite,Lisbon,Portugal,Budget,75,4.0,"Gym, Laundry, Spa, Room Service",49
+Hotel Lisbon Comfort,Lisbon,Portugal,Budget,56,3.6,"Airport Shuttle, WiFi, Laundry, Spa, Parking, Gym, Restaurant",29
+City Lisbon Plaza,Lisbon,Portugal,Business,124,3.5,"Airport Shuttle, Gym, Room Service, Pool, Restaurant, Bar",6
+Star Lisbon View,Lisbon,Portugal,Business,144,3.8,"Airport Shuttle, Bar, Spa, Room Service, Gym, Parking",29
+Palace Interlaken Haven,Interlaken,Switzerland,Boutique,102,3.8,"WiFi, Laundry, Spa, Pool",6
+Royal Interlaken Luxe,Interlaken,Switzerland,Resort,324,4.2,"Bar, Gym, Pool, Airport Shuttle, Room Service, Parking",11
+The Interlaken Haven,Interlaken,Switzerland,Resort,363,3.6,"Pool, Restaurant, Laundry, Airport Shuttle, Parking",7
+City Interlaken Oasis,Interlaken,Switzerland,Boutique,164,4.8,"Pool, Airport Shuttle, Bar, Room Service, Spa, Laundry, Parking",16
+City Reykjavik Haven,Reykjavik,Iceland,Heritage,188,4.0,"Pool, Restaurant, Room Service, Laundry, Spa",41
+Palace Reykjavik Escape,Reykjavik,Iceland,Resort,304,4.0,"Bar, Restaurant, Parking, Room Service, WiFi, Airport Shuttle",17
+Hotel Reykjavik Oasis,Reykjavik,Iceland,Luxury,450,4.5,"Room Service, WiFi, Pool, Gym, Laundry, Spa, Bar",24
+Star Reykjavik Escape,Reykjavik,Iceland,Heritage,204,4.0,"Restaurant, Laundry, Parking, Pool, WiFi, Airport Shuttle, Gym",12
+City Vienna Elite,Vienna,Austria,Heritage,192,5.0,"Restaurant, Spa, Bar, Pool, Gym",5
+City Vienna Elite,Vienna,Austria,Heritage,152,4.5,"Pool, WiFi, Restaurant, Spa, Airport Shuttle, Bar, Gym",16
+Le Vienna Suite,Vienna,Austria,Luxury,258,3.7,"Pool, Spa, Laundry, Restaurant, Parking, Airport Shuttle",43
+Hotel Vienna Plaza,Vienna,Austria,Resort,400,4.0,"Laundry, Pool, Spa, Bar",18
+Grand Dublin Elite,Dublin,Ireland,Boutique,170,4.1,"Restaurant, WiFi, Spa, Gym, Bar, Airport Shuttle, Room Service",9
+Hotel Dublin Haven,Dublin,Ireland,Heritage,158,4.9,"Pool, WiFi, Gym, Airport Shuttle, Room Service",43
+Star Dublin Haven,Dublin,Ireland,Heritage,223,4.9,"Room Service, Pool, WiFi, Spa, Bar, Gym, Restaurant",6
+Hotel Dublin View,Dublin,Ireland,Luxury,500,4.4,"Room Service, Parking, Laundry, Gym, Pool",42
+Park Copenhagen Comfort,Copenhagen,Denmark,Business,132,4.8,"Airport Shuttle, Room Service, Restaurant, Bar, Spa, Parking",7
+Grand Copenhagen Escape,Copenhagen,Denmark,Business,141,4.5,"Airport Shuttle, WiFi, Spa, Restaurant, Gym, Laundry, Room Service",45
+The Copenhagen Luxe,Copenhagen,Denmark,Business,126,3.7,"Gym, Restaurant, WiFi, Parking, Spa",10
+Grand Copenhagen Suite,Copenhagen,Denmark,Budget,71,4.3,"Airport Shuttle, Room Service, Parking, Pool, Spa, Restaurant",14
+Hotel Stockholm View,Stockholm,Sweden,Business,98,4.0,"WiFi, Restaurant, Parking, Airport Shuttle, Room Service, Bar",47
+Royal Stockholm Suite,Stockholm,Sweden,Business,132,4.2,"Spa, Laundry, Airport Shuttle, Pool, Parking, WiFi",25
+Park Stockholm Oasis,Stockholm,Sweden,Heritage,129,3.7,"Pool, Room Service, Laundry, Restaurant, Spa, WiFi",14
+Royal Stockholm Comfort,Stockholm,Sweden,Business,133,4.5,"Parking, Airport Shuttle, Bar, Room Service, Laundry, Spa",39
+Star Tokyo Comfort,Tokyo,Japan,Luxury,320,4.2,"Pool, Room Service, Gym, Bar",24
+The Tokyo Escape,Tokyo,Japan,Luxury,228,3.9,"Laundry, Gym, Parking, Pool, WiFi, Restaurant, Spa",44
+Hotel Tokyo Suite,Tokyo,Japan,Heritage,185,4.2,"Room Service, Restaurant, Gym, WiFi",33
+Star Tokyo Haven,Tokyo,Japan,Boutique,132,3.8,"Room Service, Pool, Spa, Laundry, Restaurant, Gym, Bar",49
+The Kyoto Oasis,Kyoto,Japan,Boutique,172,4.9,"Restaurant, Spa, Bar, Pool, Room Service, Airport Shuttle, Gym",48
+Royal Kyoto Comfort,Kyoto,Japan,Heritage,213,4.6,"Restaurant, Bar, Airport Shuttle, Pool",17
+City Kyoto Escape,Kyoto,Japan,Budget,62,5.0,"Bar, Pool, Room Service, WiFi, Parking, Laundry",48
+Palace Kyoto Plaza,Kyoto,Japan,Heritage,151,4.2,"Laundry, Airport Shuttle, Bar, WiFi, Room Service, Pool",35
+Star Seoul Plaza,Seoul,South Korea,Luxury,367,4.9,"Airport Shuttle, Pool, Gym, WiFi, Laundry, Room Service",36
+Grand Seoul Luxe,Seoul,South Korea,Luxury,475,4.4,"Airport Shuttle, Pool, Room Service, Restaurant, Spa",22
+Villa Seoul Luxe,Seoul,South Korea,Luxury,427,4.3,"WiFi, Airport Shuttle, Restaurant, Pool, Laundry, Spa",10
+Hotel Seoul View,Seoul,South Korea,Heritage,152,4.7,"Pool, Parking, Spa, Restaurant, Laundry",19
+Royal Beijing View,Beijing,China,Boutique,118,4.7,"WiFi, Gym, Laundry, Parking",20
+Villa Beijing Central,Beijing,China,Resort,369,4.3,"Room Service, Laundry, Bar, Restaurant",42
+Park Beijing Plaza,Beijing,China,Luxury,313,4.2,"WiFi, Room Service, Airport Shuttle, Spa",48
+Park Beijing Suite,Beijing,China,Luxury,237,3.7,"Airport Shuttle, Parking, Restaurant, Spa, Room Service, Bar",32
+Grand Shanghai Plaza,Shanghai,China,Luxury,310,4.7,"Airport Shuttle, Pool, Bar, Spa, Gym, Room Service, Restaurant",14
+Park Shanghai Comfort,Shanghai,China,Heritage,215,4.7,"Laundry, Parking, Bar, Room Service",12
+Villa Shanghai Oasis,Shanghai,China,Business,129,4.4,"Gym, Room Service, Spa, Airport Shuttle, WiFi",27
+Villa Shanghai Comfort,Shanghai,China,Resort,396,4.4,"WiFi, Gym, Restaurant, Bar, Parking, Airport Shuttle",27
+Royal Hong Elite,Hong Kong,China,Luxury,489,3.6,"Airport Shuttle, Laundry, Room Service, Gym, Pool",28
+Villa Hong View,Hong Kong,China,Boutique,119,4.5,"Room Service, Airport Shuttle, Laundry, Restaurant, Spa, Bar",22
+City Hong Comfort,Hong Kong,China,Budget,57,4.3,"WiFi, Spa, Airport Shuttle, Restaurant, Laundry, Bar",18
+Hotel Hong Elite,Hong Kong,China,Boutique,141,4.6,"Gym, Airport Shuttle, Spa, Restaurant, Parking",47
+Grand Bangkok Oasis,Bangkok,Thailand,Boutique,102,4.4,"Airport Shuttle, Restaurant, Pool, Spa, WiFi, Gym, Room Service",44
+Villa Bangkok Comfort,Bangkok,Thailand,Business,145,4.3,"Restaurant, Bar, Spa, Gym, Pool, WiFi, Laundry",38
+Hotel Bangkok Escape,Bangkok,Thailand,Resort,240,3.7,"Gym, Laundry, Pool, Room Service, Bar",36
+Star Bangkok View,Bangkok,Thailand,Business,172,4.8,"Gym, Room Service, Pool, Spa, Airport Shuttle, Laundry",22
+The Chiang Escape,Chiang Mai,Thailand,Resort,295,3.6,"Pool, Laundry, Airport Shuttle, Spa, Restaurant, Bar",7
+Star Chiang Luxe,Chiang Mai,Thailand,Business,154,4.2,"Pool, Parking, Gym, WiFi, Laundry, Spa",33
+City Chiang View,Chiang Mai,Thailand,Resort,279,4.7,"Bar, Pool, Laundry, WiFi",40
+Palace Chiang Haven,Chiang Mai,Thailand,Heritage,205,3.6,"Bar, Restaurant, Airport Shuttle, Pool, Parking",50
+Le Singapore Plaza,Singapore,Singapore,Luxury,392,4.5,"Parking, Bar, WiFi, Gym, Airport Shuttle, Pool, Restaurant",26
+Hotel Singapore Luxe,Singapore,Singapore,Business,127,4.3,"Bar, Gym, Airport Shuttle, Pool",15
+Star Singapore Elite,Singapore,Singapore,Budget,32,5.0,"Room Service, Spa, Parking, Gym, Laundry, Pool",28
+Star Singapore Suite,Singapore,Singapore,Heritage,227,4.9,"Laundry, Gym, Restaurant, WiFi, Bar",35
+City Bali Comfort,Bali (Denpasar/Ubud),Indonesia,Boutique,136,3.9,"Airport Shuttle, Pool, Spa, Laundry, Room Service",27
+Palace Bali Central,Bali (Denpasar/Ubud),Indonesia,Luxury,402,4.1,"Bar, Pool, Laundry, Airport Shuttle",14
+The Bali Haven,Bali (Denpasar/Ubud),Indonesia,Budget,74,4.4,"WiFi, Restaurant, Spa, Airport Shuttle",14
+Star Bali Plaza,Bali (Denpasar/Ubud),Indonesia,Resort,240,3.7,"Airport Shuttle, Room Service, Pool, WiFi, Spa",43
+The Hanoi Plaza,Hanoi,Vietnam,Resort,254,3.5,"Spa, Airport Shuttle, Gym, Bar, Parking, WiFi",38
+Grand Hanoi Plaza,Hanoi,Vietnam,Boutique,200,4.1,"WiFi, Airport Shuttle, Bar, Gym, Room Service, Laundry, Parking",9
+Hotel Hanoi Comfort,Hanoi,Vietnam,Boutique,196,4.0,"Gym, Room Service, Parking, Bar, Pool, Airport Shuttle",9
+Park Hanoi Central,Hanoi,Vietnam,Heritage,200,4.9,"Parking, Room Service, Restaurant, WiFi, Bar, Pool, Gym",27
+Villa Ho Haven,Ho Chi Minh City,Vietnam,Luxury,263,4.8,"Bar, Gym, Room Service, Laundry, Spa, Parking, Restaurant",10
+Palace Ho Comfort,Ho Chi Minh City,Vietnam,Heritage,202,3.7,"Restaurant, Laundry, Room Service, Parking, Bar, Spa",15
+Park Ho Escape,Ho Chi Minh City,Vietnam,Heritage,231,3.9,"Pool, Airport Shuttle, Bar, Restaurant",48
+The Ho Elite,Ho Chi Minh City,Vietnam,Budget,32,4.0,"Laundry, Gym, Room Service, Parking",28
+Grand Delhi View,Delhi,India,Business,140,3.9,"WiFi, Gym, Room Service, Restaurant",29
+Grand Delhi Haven,Delhi,India,Resort,336,4.5,"Spa, Pool, Gym, Airport Shuttle, WiFi, Laundry, Parking",50
+Grand Delhi Escape,Delhi,India,Business,160,4.8,"Gym, Bar, Spa, WiFi, Pool",13
+Park Delhi Central,Delhi,India,Budget,65,4.4,"Pool, Restaurant, Airport Shuttle, Bar",35
+Palace Mumbai Oasis,Mumbai,India,Resort,344,4.2,"Gym, Parking, Laundry, Airport Shuttle, Pool, Spa",37
+Grand Mumbai Plaza,Mumbai,India,Luxury,278,4.0,"Pool, Restaurant, Spa, Bar, Parking, Gym",13
+Le Mumbai View,Mumbai,India,Heritage,159,3.8,"Laundry, WiFi, Parking, Room Service, Airport Shuttle, Restaurant",21
+Hotel Mumbai View,Mumbai,India,Heritage,194,4.5,"Room Service, Spa, Airport Shuttle, Gym, Parking, WiFi",49
+Royal Jaipur Suite,Jaipur,India,Luxury,412,4.0,"Bar, Airport Shuttle, Gym, Parking, Room Service, Restaurant",40
+Villa Jaipur Luxe,Jaipur,India,Luxury,438,3.6,"Airport Shuttle, Laundry, Spa, Parking, Pool, Gym",41
+Villa Jaipur Luxe,Jaipur,India,Heritage,198,4.2,"Airport Shuttle, Parking, Room Service, Pool",18
+Villa Jaipur Central,Jaipur,India,Resort,395,3.9,"Pool, Airport Shuttle, Gym, Room Service",28
+Villa Dubai Central,Dubai,United Arab Emirates,Business,161,4.3,"Airport Shuttle, Parking, Room Service, Laundry",40
+Star Dubai View,Dubai,United Arab Emirates,Boutique,112,4.3,"Gym, Spa, Airport Shuttle, Restaurant, WiFi, Bar",7
+Villa Dubai Suite,Dubai,United Arab Emirates,Budget,59,4.0,"Gym, Airport Shuttle, Restaurant, Room Service, Laundry, Parking",37
+Park Dubai View,Dubai,United Arab Emirates,Resort,264,5.0,"WiFi, Room Service, Restaurant, Bar, Parking, Airport Shuttle",19
+The Istanbul View,Istanbul,Turkey,Heritage,217,3.7,"WiFi, Pool, Spa, Laundry, Room Service",25
+Royal Istanbul Oasis,Istanbul,Turkey,Business,168,4.6,"Parking, Bar, Room Service, Restaurant, Spa",25
+Park Istanbul Plaza,Istanbul,Turkey,Budget,64,4.4,"Spa, Restaurant, Parking, Pool, Gym",23
+Hotel Istanbul Suite,Istanbul,Turkey,Heritage,190,3.9,"Airport Shuttle, Bar, Gym, Room Service, WiFi, Laundry, Parking",27
+Le New Suite,New York City,USA,Business,124,3.7,"Spa, WiFi, Laundry, Bar, Pool",8
+Palace New Escape,New York City,USA,Luxury,441,4.1,"Room Service, Spa, Restaurant, Gym, Airport Shuttle, WiFi, Laundry",46
+Hotel New Plaza,New York City,USA,Resort,189,4.7,"Restaurant, WiFi, Parking, Gym, Laundry",43
+Villa New Haven,New York City,USA,Luxury,432,4.8,"Restaurant, Spa, Pool, Gym, Room Service, Parking, Airport Shuttle",50
+The Los Escape,Los Angeles,USA,Budget,66,4.7,"Pool, Airport Shuttle, Laundry, Room Service, Parking, Spa",25
+The Los Haven,Los Angeles,USA,Budget,45,4.4,"Restaurant, Bar, Spa, WiFi",47
+Park Los Haven,Los Angeles,USA,Luxury,281,4.5,"Bar, Spa, Parking, Pool, Room Service, Airport Shuttle",34
+Star Los Escape,Los Angeles,USA,Heritage,175,4.6,"Parking, Room Service, Bar, WiFi",41
+The San Plaza,San Francisco,USA,Luxury,458,4.0,"Pool, Spa, Room Service, WiFi, Restaurant, Parking, Airport Shuttle",34
+City San Oasis,San Francisco,USA,Budget,66,4.6,"Restaurant, WiFi, Spa, Laundry, Parking, Bar, Room Service",27
+Grand San Plaza,San Francisco,USA,Heritage,224,3.8,"Airport Shuttle, Bar, Laundry, Spa, Room Service",29
+City San Elite,San Francisco,USA,Luxury,378,4.6,"WiFi, Laundry, Restaurant, Spa, Bar",39
+City Chicago Oasis,Chicago,USA,Business,134,3.8,"WiFi, Airport Shuttle, Laundry, Pool",18
+Grand Chicago View,Chicago,USA,Luxury,217,3.9,"Airport Shuttle, Room Service, Spa, Restaurant",18
+Royal Chicago Plaza,Chicago,USA,Luxury,348,3.9,"Parking, Spa, Airport Shuttle, Gym, Room Service",8
+Star Chicago Elite,Chicago,USA,Resort,268,4.7,"Airport Shuttle, Laundry, Gym, Room Service, Spa, Pool",39
+Hotel Miami Luxe,Miami,USA,Business,149,5.0,"Airport Shuttle, Spa, Restaurant, Pool, Gym",46
+Park Miami Escape,Miami,USA,Luxury,247,4.1,"Pool, Spa, Parking, Room Service",18
+Le Miami Central,Miami,USA,Boutique,194,4.9,"Airport Shuttle, Spa, Bar, Laundry, Gym",29
+City Miami Escape,Miami,USA,Business,155,3.6,"Bar, Spa, Laundry, Gym, Parking, WiFi, Pool",14
+Le New Plaza,New Orleans,USA,Luxury,499,3.8,"Airport Shuttle, Spa, Room Service, Restaurant, Bar",48
+Le New Suite,New Orleans,USA,Boutique,121,4.6,"Gym, Parking, WiFi, Restaurant, Room Service, Bar, Airport Shuttle",5
+Royal New Luxe,New Orleans,USA,Business,91,4.2,"Laundry, Room Service, Parking, WiFi",5
+City New Oasis,New Orleans,USA,Resort,317,3.5,"Gym, Pool, Parking, Restaurant, Room Service, Bar, Airport Shuttle",44
+Le Denver Escape,Denver,USA,Resort,275,4.2,"Spa, Restaurant, Pool, Bar, Airport Shuttle",7
+Palace Denver Oasis,Denver,USA,Luxury,393,4.6,"Room Service, Airport Shuttle, Bar, Restaurant",11
+The Denver Luxe,Denver,USA,Resort,249,4.9,"Parking, WiFi, Gym, Airport Shuttle, Room Service, Laundry",18
+Royal Denver Oasis,Denver,USA,Resort,241,4.5,"Airport Shuttle, Gym, Pool, Restaurant, Bar, Parking",8
+Palace Vancouver Luxe,Vancouver,Canada,Luxury,238,5.0,"WiFi, Restaurant, Room Service, Spa, Pool, Gym",40
+Palace Vancouver Elite,Vancouver,Canada,Business,100,4.7,"Pool, Restaurant, Gym, Spa",50
+Royal Vancouver Oasis,Vancouver,Canada,Heritage,198,4.2,"Pool, Gym, Laundry, Room Service, Spa, Bar",40
+City Vancouver Oasis,Vancouver,Canada,Resort,321,4.4,"Airport Shuttle, WiFi, Restaurant, Spa, Laundry, Parking",40
+Star Toronto Plaza,Toronto,Canada,Budget,73,4.0,"Gym, Pool, Laundry, Spa, Room Service, Airport Shuttle, Bar",35
+Villa Toronto Haven,Toronto,Canada,Luxury,326,4.2,"Restaurant, WiFi, Airport Shuttle, Gym, Laundry",29
+Park Toronto Escape,Toronto,Canada,Boutique,176,4.4,"Room Service, Bar, Gym, Spa, Laundry",23
+Park Toronto View,Toronto,Canada,Heritage,220,4.0,"Laundry, Parking, Gym, Bar, Restaurant",6
+Park Montreal Luxe,Montreal,Canada,Heritage,224,4.5,"Restaurant, Spa, Laundry, Bar, Pool",50
+Palace Montreal Comfort,Montreal,Canada,Business,164,4.9,"Parking, WiFi, Bar, Room Service, Restaurant, Airport Shuttle, Laundry",11
+Villa Montreal Elite,Montreal,Canada,Budget,66,5.0,"Airport Shuttle, Pool, WiFi, Room Service, Gym, Parking",37
+City Montreal Plaza,Montreal,Canada,Heritage,215,4.1,"Bar, WiFi, Room Service, Parking, Gym",31
+Grand Mexico Elite,Mexico City,Mexico,Luxury,378,4.3,"Room Service, Pool, Laundry, Bar, Airport Shuttle, Spa",25
+Le Mexico Central,Mexico City,Mexico,Luxury,258,4.9,"Parking, Gym, Laundry, Room Service, Restaurant",32
+Hotel Mexico Oasis,Mexico City,Mexico,Business,174,3.5,"Room Service, Airport Shuttle, Parking, WiFi, Bar",18
+Le Mexico Comfort,Mexico City,Mexico,Budget,36,3.8,"Restaurant, Room Service, Bar, Laundry",29
+Palace Cancun View,Cancun,Mexico,Resort,338,4.7,"Laundry, Pool, Gym, Room Service, WiFi, Parking",24
+Royal Cancun Escape,Cancun,Mexico,Luxury,272,4.4,"Gym, Room Service, Laundry, Restaurant, Pool, Spa, Parking",13
+Villa Cancun Suite,Cancun,Mexico,Budget,52,4.7,"Airport Shuttle, Room Service, Laundry, Bar, Spa, Parking, Pool",10
+The Cancun Luxe,Cancun,Mexico,Resort,317,3.8,"Laundry, Room Service, Pool, Restaurant, WiFi, Gym, Airport Shuttle",39
+Park Rio Plaza,Rio de Janeiro,Brazil,Luxury,311,3.9,"Room Service, Restaurant, Bar, Airport Shuttle",10
+Grand Rio Luxe,Rio de Janeiro,Brazil,Business,178,3.7,"Spa, Laundry, WiFi, Restaurant, Gym",39
+Star Rio Plaza,Rio de Janeiro,Brazil,Boutique,190,4.9,"Gym, Airport Shuttle, WiFi, Laundry",46
+Royal Rio Luxe,Rio de Janeiro,Brazil,Budget,75,4.2,"Airport Shuttle, Laundry, Room Service, WiFi, Bar, Parking",30
+Le Buenos Escape,Buenos Aires,Argentina,Resort,180,4.6,"Bar, Pool, Airport Shuttle, Parking, Spa, Room Service, Laundry",22
+Le Buenos Escape,Buenos Aires,Argentina,Boutique,116,4.7,"WiFi, Pool, Room Service, Laundry",12
+Park Buenos Suite,Buenos Aires,Argentina,Budget,57,3.7,"Pool, Bar, Restaurant, WiFi, Gym, Laundry",8
+Le Buenos Luxe,Buenos Aires,Argentina,Business,180,3.8,"Gym, Spa, Room Service, WiFi",5
+Villa Cusco Comfort,Cusco,Peru,Heritage,178,4.1,"Pool, Bar, Parking, Gym",13
+Royal Cusco Elite,Cusco,Peru,Business,91,4.2,"Gym, Airport Shuttle, Room Service, Parking, Pool",10
+Royal Cusco Comfort,Cusco,Peru,Luxury,396,3.9,"Spa, Parking, Restaurant, Airport Shuttle",49
+Le Cusco Luxe,Cusco,Peru,Luxury,465,3.9,"Spa, Room Service, Airport Shuttle, WiFi",20
+Star Lima Comfort,Lima,Peru,Business,130,4.8,"Bar, Parking, Gym, Airport Shuttle, Spa, WiFi, Restaurant",42
+The Lima Haven,Lima,Peru,Luxury,310,4.4,"Airport Shuttle, Laundry, Pool, Bar, Restaurant, Parking, Room Service",22
+Le Lima Comfort,Lima,Peru,Luxury,461,4.4,"Restaurant, Airport Shuttle, Spa, WiFi",20
+Palace Lima Comfort,Lima,Peru,Luxury,432,3.7,"WiFi, Gym, Room Service, Parking, Restaurant",38
+Le Santiago Elite,Santiago,Chile,Heritage,150,4.7,"Bar, Airport Shuttle, Restaurant, Room Service",9
+Star Santiago Comfort,Santiago,Chile,Boutique,165,4.8,"Bar, Gym, Restaurant, Airport Shuttle, WiFi",41
+Grand Santiago Luxe,Santiago,Chile,Heritage,131,4.2,"Gym, Laundry, WiFi, Restaurant, Bar, Spa, Pool",25
+Palace Santiago Escape,Santiago,Chile,Budget,34,4.5,"Gym, Spa, WiFi, Parking",9
+Le Bogotá Haven,Bogotá,Colombia,Business,148,3.8,"Laundry, Spa, Room Service, Gym, Restaurant, Parking",17
+City Bogotá Luxe,Bogotá,Colombia,Heritage,208,4.5,"Bar, WiFi, Airport Shuttle, Room Service",24
+Hotel Bogotá Plaza,Bogotá,Colombia,Luxury,321,3.6,"Parking, Airport Shuttle, Bar, Spa, Room Service",10
+Grand Bogotá Plaza,Bogotá,Colombia,Resort,331,4.2,"Spa, Restaurant, Parking, Airport Shuttle, Gym",30
+Villa Sydney Escape,Sydney,Australia,Heritage,154,4.7,"Gym, Pool, Laundry, Spa",34
+Palace Sydney Comfort,Sydney,Australia,Boutique,198,4.2,"Pool, Gym, Restaurant, Airport Shuttle",50
+Star Sydney Central,Sydney,Australia,Heritage,183,5.0,"Parking, WiFi, Restaurant, Gym, Pool, Laundry, Spa",33
+City Sydney Luxe,Sydney,Australia,Resort,211,3.6,"Gym, Spa, Airport Shuttle, Laundry, Bar",45
+Grand Melbourne View,Melbourne,Australia,Heritage,170,4.9,"Gym, Pool, Bar, WiFi, Airport Shuttle, Spa, Room Service",15
+Palace Melbourne Oasis,Melbourne,Australia,Resort,289,4.0,"Restaurant, Laundry, Room Service, Pool, WiFi",44
+Star Melbourne Luxe,Melbourne,Australia,Resort,302,3.6,"Gym, Airport Shuttle, Spa, Bar, Restaurant, Pool, WiFi",29
+Villa Melbourne Suite,Melbourne,Australia,Heritage,248,4.0,"Gym, WiFi, Bar, Restaurant, Pool, Parking",22
+Park Cairns Plaza,Cairns,Australia,Luxury,383,3.9,"Restaurant, Parking, WiFi, Airport Shuttle, Pool",41
+Villa Cairns Elite,Cairns,Australia,Business,130,4.9,"Bar, Gym, Spa, Airport Shuttle",36
+Le Cairns Elite,Cairns,Australia,Resort,239,3.5,"WiFi, Bar, Spa, Airport Shuttle, Pool, Gym, Parking",25
+The Cairns Elite,Cairns,Australia,Luxury,500,4.9,"Airport Shuttle, Pool, Bar, Gym, Laundry, Parking",15
+Palace Auckland Suite,Auckland,New Zealand,Heritage,211,3.8,"Airport Shuttle, Restaurant, Parking, Pool, Laundry",5
+Star Auckland Oasis,Auckland,New Zealand,Heritage,176,4.5,"Room Service, Gym, Bar, Laundry",9
+Villa Auckland Escape,Auckland,New Zealand,Budget,70,4.2,"Spa, Laundry, Pool, Gym, Airport Shuttle, WiFi",5
+Palace Auckland Suite,Auckland,New Zealand,Luxury,414,4.3,"Room Service, Spa, Gym, Parking",9
+Le Queenstown Central,Queenstown,New Zealand,Luxury,363,4.8,"Pool, Parking, Laundry, Gym, Restaurant",44
+The Queenstown Oasis,Queenstown,New Zealand,Business,110,4.0,"Airport Shuttle, Parking, Restaurant, Bar, Gym",24
+Grand Queenstown Central,Queenstown,New Zealand,Budget,66,4.0,"Pool, Restaurant, Room Service, Laundry, WiFi, Bar, Airport Shuttle",15
+Le Queenstown Comfort,Queenstown,New Zealand,Heritage,245,4.8,"Pool, Parking, Airport Shuttle, Laundry, Gym, Spa",28
+Park Edinburgh Central,Edinburgh,United Kingdom,Budget,58,4.3,"Pool, Laundry, Bar, Airport Shuttle, Restaurant",31
+Hotel Edinburgh Plaza,Edinburgh,United Kingdom,Resort,317,4.4,"Room Service, Restaurant, Pool, Spa, Bar",7
+Star Edinburgh Plaza,Edinburgh,United Kingdom,Resort,210,3.8,"Spa, Laundry, Gym, WiFi, Parking",10
+Palace Edinburgh Luxe,Edinburgh,United Kingdom,Heritage,137,3.6,"Parking, Bar, Restaurant, Room Service, Spa, WiFi, Laundry",12
+Royal Manchester Elite,Manchester,United Kingdom,Business,102,4.7,"Airport Shuttle, Restaurant, Laundry, Bar, Spa, Parking",43
+The Manchester Elite,Manchester,United Kingdom,Business,169,3.6,"Spa, WiFi, Room Service, Gym, Airport Shuttle, Parking",26
+Le Manchester Haven,Manchester,United Kingdom,Boutique,187,4.0,"Bar, Restaurant, Airport Shuttle, Parking, Laundry, WiFi, Pool",33
+Palace Manchester Suite,Manchester,United Kingdom,Budget,53,3.6,"Gym, Parking, WiFi, Pool, Airport Shuttle, Bar, Room Service",20
+Park Barcelona Central,Barcelona,Spain,Luxury,384,4.3,"WiFi, Spa, Bar, Parking",43
+Royal Barcelona Suite,Barcelona,Spain,Business,134,4.6,"Restaurant, WiFi, Airport Shuttle, Parking",15
+Hotel Barcelona Luxe,Barcelona,Spain,Resort,346,4.3,"Room Service, Gym, Parking, Restaurant",5
+Le Barcelona View,Barcelona,Spain,Budget,75,4.8,"Room Service, Restaurant, Spa, Laundry, Gym, Parking",44
+Star Seville Comfort,Seville,Spain,Business,137,3.9,"Room Service, Pool, Bar, Gym",45
+Le Seville Haven,Seville,Spain,Boutique,119,4.8,"Bar, Gym, WiFi, Laundry, Spa, Parking, Restaurant",31
+Palace Seville Central,Seville,Spain,Business,114,4.5,"Bar, Parking, Restaurant, Airport Shuttle, Pool, Room Service, Laundry",23
+Park Seville Elite,Seville,Spain,Luxury,332,4.5,"Bar, Spa, Restaurant, Parking, Gym",28
+Star Florence Haven,Florence,Italy,Boutique,160,4.2,"Parking, Pool, Airport Shuttle, Restaurant, Gym",31
+Royal Florence Elite,Florence,Italy,Luxury,302,4.0,"Pool, Room Service, Bar, Parking, Laundry",25
+The Florence Central,Florence,Italy,Heritage,160,4.2,"Gym, Airport Shuttle, Parking, Spa",32
+Palace Florence Central,Florence,Italy,Business,137,4.6,"WiFi, Laundry, Spa, Pool, Bar",27
+Royal Venice Comfort,Venice,Italy,Boutique,175,4.7,"Restaurant, Room Service, Bar, Spa, Parking, Pool",26
+Villa Venice Luxe,Venice,Italy,Business,119,3.8,"Laundry, Parking, Gym, WiFi",28
+The Venice Oasis,Venice,Italy,Heritage,132,4.5,"WiFi, Pool, Airport Shuttle, Spa",29
+City Venice Haven,Venice,Italy,Luxury,442,4.0,"Parking, Restaurant, Gym, Spa",11
+Star Munich Comfort,Munich,Germany,Resort,307,4.4,"Parking, Spa, Bar, Room Service, Laundry, Gym",15
+City Munich Suite,Munich,Germany,Luxury,306,3.5,"Pool, Room Service, Gym, WiFi",37
+Grand Munich Haven,Munich,Germany,Luxury,318,3.6,"WiFi, Restaurant, Bar, Airport Shuttle, Room Service",25
+Grand Munich Comfort,Munich,Germany,Business,174,4.0,"Laundry, Restaurant, Pool, Gym, Airport Shuttle, Room Service, WiFi",30
+Park Hamburg Haven,Hamburg,Germany,Business,143,3.7,"Gym, Pool, Airport Shuttle, Restaurant",35
+Park Hamburg Elite,Hamburg,Germany,Resort,187,4.2,"Pool, Airport Shuttle, Room Service, WiFi, Parking, Gym, Restaurant",5
+City Hamburg View,Hamburg,Germany,Heritage,144,4.1,"Room Service, Bar, Airport Shuttle, Pool, Restaurant",44
+The Hamburg Elite,Hamburg,Germany,Luxury,458,4.0,"Restaurant, WiFi, Spa, Laundry, Bar, Room Service",30
+Grand Nice Suite,Nice,France,Budget,66,4.2,"Room Service, WiFi, Pool, Spa",31
+City Nice Plaza,Nice,France,Luxury,200,4.8,"Room Service, Bar, Parking, Airport Shuttle, WiFi",19
+Villa Nice Plaza,Nice,France,Business,136,3.7,"WiFi, Bar, Parking, Airport Shuttle, Room Service",23
+City Nice Escape,Nice,France,Resort,215,3.7,"Spa, Pool, Airport Shuttle, Parking, Laundry",17
+Villa Lyon Comfort,Lyon,France,Heritage,151,4.7,"Room Service, Parking, Gym, Spa, WiFi, Restaurant, Bar",40
+Star Lyon Suite,Lyon,France,Business,178,4.6,"Pool, Airport Shuttle, Bar, Restaurant, Spa",31
+Hotel Lyon Haven,Lyon,France,Resort,386,3.7,"Parking, Bar, Spa, Pool, Airport Shuttle, Restaurant",50
+Villa Lyon Elite,Lyon,France,Boutique,169,4.6,"Parking, Room Service, Airport Shuttle, Bar, Laundry, Restaurant",23
+The Krakow Plaza,Krakow,Poland,Business,108,3.8,"Restaurant, Laundry, Gym, Airport Shuttle, WiFi",49
+Hotel Krakow Plaza,Krakow,Poland,Boutique,157,4.6,"Spa, Parking, Restaurant, Bar, Airport Shuttle, WiFi, Laundry",29
+Villa Krakow Plaza,Krakow,Poland,Business,122,4.7,"Laundry, Parking, Spa, Airport Shuttle, Bar, Pool",23
+Royal Krakow Comfort,Krakow,Poland,Business,155,3.6,"Parking, Restaurant, Gym, Pool, Laundry, Room Service",5
+Park Budapest Elite,Budapest,Hungary,Boutique,141,4.2,"Pool, Bar, Spa, Laundry, Restaurant, WiFi",37
+Palace Budapest Plaza,Budapest,Hungary,Budget,55,4.5,"Bar, Restaurant, Spa, Airport Shuttle, Parking, Laundry",35
+The Budapest Comfort,Budapest,Hungary,Resort,337,4.9,"Airport Shuttle, Pool, Laundry, Gym, Restaurant, Room Service",6
+Villa Budapest Plaza,Budapest,Hungary,Resort,255,4.0,"Pool, Gym, WiFi, Bar",9
+Hotel Brussels Oasis,Brussels,Belgium,Budget,43,4.5,"Gym, WiFi, Room Service, Bar",26
+Grand Brussels Comfort,Brussels,Belgium,Luxury,227,4.9,"Airport Shuttle, Room Service, Laundry, Spa, Gym, WiFi, Parking",48
+City Brussels Central,Brussels,Belgium,Luxury,232,4.0,"Restaurant, Laundry, Pool, Gym",33
+Palace Brussels Central,Brussels,Belgium,Business,118,4.7,"Gym, Restaurant, Bar, WiFi, Parking, Room Service",14
+The Bruges Central,Bruges,Belgium,Luxury,493,4.0,"Spa, Airport Shuttle, Gym, Pool, Parking, Bar",44
+Hotel Bruges Comfort,Bruges,Belgium,Boutique,172,4.5,"Restaurant, Pool, Laundry, WiFi",17
+Star Bruges Suite,Bruges,Belgium,Heritage,180,3.7,"Spa, Bar, Room Service, Laundry",26
+Le Bruges View,Bruges,Belgium,Resort,386,4.9,"WiFi, Bar, Spa, Airport Shuttle, Pool",50
+Palace Zurich Haven,Zurich,Switzerland,Heritage,238,4.2,"Room Service, Parking, Pool, Laundry, Bar, Restaurant",10
+Royal Zurich Plaza,Zurich,Switzerland,Boutique,193,4.8,"Laundry, Airport Shuttle, Spa, WiFi",40
+City Zurich Plaza,Zurich,Switzerland,Boutique,199,3.8,"Gym, Room Service, Pool, Spa, Laundry, Restaurant",5
+Hotel Zurich View,Zurich,Switzerland,Heritage,160,3.8,"Room Service, Bar, WiFi, Pool, Spa",19
+Le Bergen Escape,Bergen,Norway,Luxury,319,4.1,"WiFi, Laundry, Bar, Parking, Room Service, Restaurant, Gym",21
+City Bergen View,Bergen,Norway,Resort,273,4.3,"Spa, Parking, Airport Shuttle, Gym, Room Service, Laundry, Restaurant",43
+City Bergen Elite,Bergen,Norway,Luxury,425,3.8,"Gym, Bar, Pool, Parking, Room Service",31
+Grand Bergen Suite,Bergen,Norway,Boutique,126,3.5,"Gym, Laundry, Parking, Bar",37
+Star Osaka Elite,Osaka,Japan,Luxury,228,4.4,"Restaurant, Pool, Spa, Room Service",43
+Park Osaka Elite,Osaka,Japan,Business,108,4.4,"Gym, Bar, Room Service, Restaurant, Airport Shuttle, WiFi",19
+Palace Osaka Elite,Osaka,Japan,Business,156,4.5,"Laundry, Pool, Gym, Spa, Restaurant",43
+City Osaka Plaza,Osaka,Japan,Luxury,260,4.8,"Parking, Airport Shuttle, Bar, Laundry, WiFi, Restaurant, Spa",19
+Palace Sapporo Escape,Sapporo,Japan,Business,107,4.6,"Restaurant, Parking, Airport Shuttle, Gym",17
+The Sapporo View,Sapporo,Japan,Luxury,467,4.5,"Airport Shuttle, Bar, Pool, Room Service, Spa, Restaurant",21
+City Sapporo Oasis,Sapporo,Japan,Boutique,178,4.6,"Parking, Laundry, Room Service, Pool, Gym, Restaurant, Spa",21
+Star Sapporo Escape,Sapporo,Japan,Boutique,117,4.2,"Pool, Spa, Airport Shuttle, Room Service, Gym",40
+The Xi'an Elite,Xi'an,China,Resort,390,4.2,"Pool, Laundry, Restaurant, Parking, Gym, WiFi, Room Service",29
+Star Xi'an Plaza,Xi'an,China,Business,97,4.5,"WiFi, Spa, Restaurant, Pool, Laundry, Room Service, Airport Shuttle",44
+The Xi'an Escape,Xi'an,China,Budget,71,4.7,"Airport Shuttle, Laundry, Spa, Restaurant, WiFi, Bar",10
+Le Xi'an Plaza,Xi'an,China,Resort,237,4.2,"Laundry, WiFi, Restaurant, Pool, Spa, Room Service, Parking",40
+City Chengdu Haven,Chengdu,China,Luxury,374,4.5,"Laundry, Room Service, Spa, Airport Shuttle, Gym, Parking, Restaurant",42
+Park Chengdu Comfort,Chengdu,China,Luxury,332,4.5,"Bar, Airport Shuttle, Laundry, Restaurant, Parking",5
+Le Chengdu Luxe,Chengdu,China,Heritage,207,3.6,"Room Service, Bar, Parking, Pool, Restaurant",22
+Hotel Chengdu Suite,Chengdu,China,Budget,45,3.8,"Laundry, Bar, Gym, Airport Shuttle, WiFi",12
+Park Busan View,Busan,South Korea,Luxury,203,4.1,"Room Service, Restaurant, Laundry, Pool, Parking, Gym",30
+Star Busan Elite,Busan,South Korea,Budget,63,4.3,"Gym, Room Service, Pool, Bar, Restaurant, Spa, Laundry",49
+The Busan Luxe,Busan,South Korea,Luxury,394,3.8,"Spa, Restaurant, Room Service, Parking, Gym, Bar",16
+Palace Busan Luxe,Busan,South Korea,Business,137,3.9,"Laundry, Gym, Spa, Airport Shuttle, WiFi",22
+City Varanasi Oasis,Varanasi,India,Budget,42,3.8,"Gym, Parking, Bar, Airport Shuttle, Spa, Laundry, Restaurant",40
+The Varanasi Oasis,Varanasi,India,Resort,235,4.2,"Room Service, Bar, Restaurant, Gym",28
+City Varanasi Haven,Varanasi,India,Resort,269,4.4,"Restaurant, Bar, Parking, Room Service, Laundry",36
+Park Varanasi Comfort,Varanasi,India,Heritage,157,4.8,"Airport Shuttle, Laundry, Pool, WiFi, Room Service, Gym",19
+Villa Goa Haven,Goa,India,Boutique,182,4.7,"Laundry, Parking, Room Service, Spa, Pool, Bar",6
+Hotel Goa Haven,Goa,India,Budget,43,3.6,"Parking, WiFi, Laundry, Airport Shuttle, Spa, Restaurant, Room Service",11
+Star Goa Elite,Goa,India,Boutique,149,4.6,"Gym, Laundry, Parking, WiFi, Airport Shuttle, Room Service, Restaurant",35
+City Goa Haven,Goa,India,Business,179,4.4,"Laundry, Airport Shuttle, Restaurant, Gym, Spa, Room Service, Pool",10
+Le Phuket Escape,Phuket,Thailand,Business,128,4.3,"Bar, Restaurant, Room Service, Parking, WiFi",49
+Park Phuket Haven,Phuket,Thailand,Business,127,4.7,"Spa, Airport Shuttle, Parking, Laundry, Pool, Bar",50
+Palace Phuket Oasis,Phuket,Thailand,Heritage,181,4.3,"Restaurant, Parking, Laundry, Spa, Pool, WiFi",16
+Le Phuket Comfort,Phuket,Thailand,Budget,69,3.8,"Gym, WiFi, Parking, Pool",11
+Le Da Elite,Da Nang,Vietnam,Boutique,101,3.5,"Bar, Airport Shuttle, Restaurant, Parking, Spa",28
+The Da Escape,Da Nang,Vietnam,Business,97,3.6,"Gym, Spa, Restaurant, Airport Shuttle, Parking, WiFi, Room Service",50
+Palace Da Suite,Da Nang,Vietnam,Budget,77,4.3,"Room Service, Airport Shuttle, Restaurant, Gym, Pool",45
+The Da Plaza,Da Nang,Vietnam,Heritage,196,3.8,"Spa, Pool, Laundry, Bar",32
+The Kuala Elite,Kuala Lumpur,Malaysia,Boutique,115,3.5,"Laundry, Room Service, Gym, Parking",10
+Royal Kuala Suite,Kuala Lumpur,Malaysia,Budget,73,3.6,"Parking, Pool, Gym, Spa, Laundry",25
+Villa Kuala Suite,Kuala Lumpur,Malaysia,Resort,271,3.9,"Room Service, Laundry, Restaurant, Parking",49
+Hotel Kuala View,Kuala Lumpur,Malaysia,Business,131,3.9,"Pool, Parking, Gym, Spa, Room Service",21
+Villa Yogyakarta Suite,Yogyakarta,Indonesia,Resort,277,4.8,"Laundry, Spa, Bar, Room Service, WiFi, Restaurant",29
+City Yogyakarta Suite,Yogyakarta,Indonesia,Budget,39,4.5,"Pool, Parking, Laundry, WiFi",13
+The Yogyakarta Luxe,Yogyakarta,Indonesia,Budget,61,4.5,"WiFi, Bar, Spa, Restaurant, Parking, Laundry",5
+Park Yogyakarta Comfort,Yogyakarta,Indonesia,Budget,70,4.7,"Laundry, Restaurant, WiFi, Bar",9
+Grand Kathmandu Luxe,Kathmandu,Nepal,Boutique,112,3.8,"Laundry, Gym, Airport Shuttle, Bar, WiFi",45
+Villa Kathmandu Suite,Kathmandu,Nepal,Resort,320,4.3,"Parking, Room Service, Bar, Gym, Restaurant",25
+Palace Kathmandu Oasis,Kathmandu,Nepal,Boutique,130,4.1,"Bar, Room Service, Parking, Spa, WiFi, Laundry",23
+The Kathmandu Plaza,Kathmandu,Nepal,Resort,236,4.8,"Restaurant, Parking, Gym, WiFi",7
+Villa Jerusalem Elite,Jerusalem,Israel,Business,164,3.9,"Pool, Airport Shuttle, Spa, Bar, WiFi, Gym",35
+Park Jerusalem View,Jerusalem,Israel,Budget,68,3.6,"Bar, Laundry, Airport Shuttle, Spa",12
+Star Jerusalem Central,Jerusalem,Israel,Budget,33,4.3,"Bar, Parking, Spa, Pool, WiFi",48
+Palace Jerusalem Suite,Jerusalem,Israel,Heritage,194,4.7,"Gym, Bar, Pool, Spa, Restaurant",8
+Palace Boston Haven,Boston,USA,Resort,378,4.6,"Parking, Spa, Room Service, Laundry, Bar, Restaurant, Pool",40
+City Boston Luxe,Boston,USA,Resort,262,3.7,"Airport Shuttle, Bar, Parking, Pool, Gym, Room Service, WiFi",24
+Villa Boston View,Boston,USA,Budget,69,3.8,"Gym, Pool, Parking, Bar, WiFi, Room Service",44
+Le Boston Central,Boston,USA,Budget,74,3.5,"Parking, Spa, Laundry, Restaurant, Airport Shuttle",21
+Park Seattle View,Seattle,USA,Resort,184,4.4,"Restaurant, Gym, WiFi, Parking",17
+Star Seattle Haven,Seattle,USA,Heritage,219,4.5,"Pool, WiFi, Restaurant, Airport Shuttle, Bar, Spa",19
+City Seattle Comfort,Seattle,USA,Business,158,3.8,"Parking, WiFi, Laundry, Pool, Restaurant, Gym, Bar",36
+Royal Seattle Central,Seattle,USA,Business,135,3.9,"WiFi, Restaurant, Airport Shuttle, Room Service, Laundry, Parking",22
+Royal Washington Escape,Washington D.C.,USA,Budget,72,4.3,"Airport Shuttle, Spa, Gym, Parking, Room Service",43
+Park Washington Plaza,Washington D.C.,USA,Boutique,183,4.8,"Parking, Gym, Airport Shuttle, Room Service, Pool, Restaurant",15
+Grand Washington Plaza,Washington D.C.,USA,Boutique,115,4.6,"Airport Shuttle, Laundry, Restaurant, Spa, Bar, Gym",14
+Grand Washington Elite,Washington D.C.,USA,Budget,31,4.4,"Laundry, Spa, Parking, Bar, WiFi",27
+Park Las Elite,Las Vegas,USA,Luxury,457,4.8,"Room Service, Gym, Parking, Pool, Airport Shuttle, WiFi, Spa",5
+Palace Las Luxe,Las Vegas,USA,Boutique,126,4.8,"Bar, Room Service, Spa, Parking, Airport Shuttle, WiFi, Laundry",25
+Star Las View,Las Vegas,USA,Business,180,4.3,"Room Service, WiFi, Spa, Restaurant, Airport Shuttle, Laundry, Parking",40
+City Las Central,Las Vegas,USA,Business,140,4.2,"Restaurant, WiFi, Gym, Spa, Bar, Airport Shuttle, Parking",37
+Royal Austin View,Austin,USA,Luxury,479,3.5,"Laundry, Spa, Room Service, WiFi, Gym, Bar, Pool",50
+Grand Austin Comfort,Austin,USA,Heritage,141,4.3,"Parking, Gym, Airport Shuttle, Restaurant, Spa, WiFi, Pool",26
+Royal Austin Elite,Austin,USA,Resort,287,4.0,"Restaurant, Gym, Pool, Room Service, Airport Shuttle, WiFi, Parking",5
+Park Austin Suite,Austin,USA,Business,153,4.4,"Room Service, Airport Shuttle, Laundry, WiFi, Restaurant, Bar, Parking",20
+Le Honolulu View,Honolulu,USA,Resort,217,4.5,"Gym, WiFi, Restaurant, Laundry",10
+Grand Honolulu Oasis,Honolulu,USA,Luxury,291,4.9,"WiFi, Pool, Restaurant, Gym, Airport Shuttle, Spa",9
+City Honolulu Comfort,Honolulu,USA,Business,105,4.0,"Parking, Spa, Laundry, Restaurant, WiFi, Bar, Airport Shuttle",35
+Star Honolulu Haven,Honolulu,USA,Heritage,210,4.9,"Parking, Room Service, Laundry, Airport Shuttle, Pool, Restaurant, Bar",50
+Hotel Calgary Central,Calgary,Canada,Boutique,159,4.6,"Laundry, Airport Shuttle, Parking, WiFi, Gym",27
+Hotel Calgary Central,Calgary,Canada,Resort,382,4.0,"WiFi, Pool, Bar, Gym, Spa, Restaurant",44
+Royal Calgary Luxe,Calgary,Canada,Luxury,369,4.5,"Gym, Room Service, Bar, Spa, Airport Shuttle, WiFi, Laundry",41
+Villa Calgary Plaza,Calgary,Canada,Heritage,204,4.7,"Pool, Gym, Restaurant, Airport Shuttle, WiFi, Parking",29
+City Quebec Elite,Quebec City,Canada,Heritage,149,4.8,"Bar, WiFi, Restaurant, Spa, Parking, Airport Shuttle",20
+Park Quebec Haven,Quebec City,Canada,Boutique,138,4.7,"Pool, Room Service, WiFi, Airport Shuttle, Spa",37
+Hotel Quebec Escape,Quebec City,Canada,Budget,76,3.7,"Parking, Gym, Spa, Bar",7
+Palace Quebec Plaza,Quebec City,Canada,Business,95,4.0,"Pool, Parking, Restaurant, WiFi",41
+Hotel Guadalajara Escape,Guadalajara,Mexico,Boutique,136,4.7,"Restaurant, Gym, Parking, Room Service",12
+Star Guadalajara Plaza,Guadalajara,Mexico,Luxury,463,3.9,"Laundry, Spa, Gym, WiFi, Room Service, Restaurant",26
+Park Guadalajara Central,Guadalajara,Mexico,Resort,192,4.1,"Airport Shuttle, Laundry, Gym, Bar",43
+Park Guadalajara View,Guadalajara,Mexico,Resort,362,5.0,"Laundry, Gym, Pool, Airport Shuttle, Bar, Spa, WiFi",34
+Park Oaxaca Suite,Oaxaca,Mexico,Boutique,118,4.1,"Bar, Room Service, Parking, WiFi, Airport Shuttle, Spa",12
+Park Oaxaca Suite,Oaxaca,Mexico,Boutique,198,4.3,"Pool, Bar, Laundry, Airport Shuttle, Gym, Restaurant, Spa",30
+Palace Oaxaca Luxe,Oaxaca,Mexico,Resort,278,4.0,"Airport Shuttle, Bar, Spa, Pool, Parking, WiFi, Room Service",12
+Star Oaxaca Suite,Oaxaca,Mexico,Resort,225,4.9,"Laundry, Pool, Airport Shuttle, Gym",36
+The Medellín Comfort,Medellín,Colombia,Heritage,120,4.6,"Room Service, Parking, Restaurant, Spa, Laundry",41
+Hotel Medellín Luxe,Medellín,Colombia,Business,176,4.6,"Pool, WiFi, Airport Shuttle, Room Service, Laundry, Gym",8
+City Medellín Central,Medellín,Colombia,Boutique,171,4.8,"Airport Shuttle, Laundry, Bar, Room Service, Spa",30
+Palace Medellín Plaza,Medellín,Colombia,Business,150,4.3,"Airport Shuttle, Gym, Restaurant, Laundry, Bar, Pool",13
+Grand Cartagena Central,Cartagena,Colombia,Luxury,273,3.6,"Room Service, Airport Shuttle, Gym, Spa, Restaurant, Parking, Bar",29
+Hotel Cartagena Elite,Cartagena,Colombia,Boutique,100,4.6,"Airport Shuttle, Parking, Bar, WiFi, Laundry, Restaurant",35
+Villa Cartagena Comfort,Cartagena,Colombia,Heritage,191,4.2,"Parking, Pool, Spa, Room Service",45
+Grand Cartagena Plaza,Cartagena,Colombia,Heritage,122,4.2,"Laundry, Bar, Airport Shuttle, Gym, Room Service, Parking, Pool",7
+Star Quito Haven,Quito,Ecuador,Heritage,163,4.4,"Laundry, WiFi, Restaurant, Spa, Parking, Pool",37
+Le Quito Haven,Quito,Ecuador,Luxury,267,3.5,"Laundry, Gym, Parking, Bar",33
+Royal Quito Haven,Quito,Ecuador,Boutique,123,4.0,"Gym, Laundry, Room Service, Airport Shuttle",31
+Hotel Quito Suite,Quito,Ecuador,Business,134,4.6,"WiFi, Gym, Room Service, Spa",35
+Park Mendoza Plaza,Mendoza,Argentina,Boutique,187,3.9,"WiFi, Restaurant, Room Service, Spa, Bar, Gym, Laundry",11
+Villa Mendoza Oasis,Mendoza,Argentina,Resort,385,3.9,"Room Service, Spa, Parking, Restaurant, Gym, Pool, Bar",40
+The Mendoza Comfort,Mendoza,Argentina,Luxury,206,4.0,"Restaurant, Spa, WiFi, Room Service, Laundry, Airport Shuttle",8
+Hotel Mendoza View,Mendoza,Argentina,Resort,399,4.1,"Pool, Gym, Restaurant, Parking, Spa",47
+Park San Haven,San Pedro de Atacama,Chile,Luxury,418,4.7,"WiFi, Airport Shuttle, Parking, Gym, Laundry, Room Service",21
+Park San Comfort,San Pedro de Atacama,Chile,Budget,42,3.7,"Spa, Pool, Room Service, Bar, Gym, WiFi, Restaurant",9
+Star San Haven,San Pedro de Atacama,Chile,Luxury,428,4.9,"Restaurant, Gym, Bar, Spa, Laundry, WiFi, Airport Shuttle",35
+Palace San Comfort,San Pedro de Atacama,Chile,Business,139,3.7,"Bar, Restaurant, Airport Shuttle, WiFi, Laundry, Room Service",28
+Villa Salvador Comfort,Salvador,Brazil,Resort,345,3.8,"Airport Shuttle, Spa, Restaurant, Bar",29
+Villa Salvador Suite,Salvador,Brazil,Luxury,243,3.8,"Room Service, Airport Shuttle, Pool, Parking, Restaurant",46
+Park Salvador Plaza,Salvador,Brazil,Boutique,104,4.7,"Airport Shuttle, Pool, Spa, Laundry",46
+City Salvador Suite,Salvador,Brazil,Heritage,138,3.6,"Room Service, WiFi, Laundry, Restaurant, Parking",20
+Royal Perth Central,Perth,Australia,Heritage,144,4.2,"Laundry, Pool, Parking, WiFi, Spa",43
+Hotel Perth Comfort,Perth,Australia,Resort,282,3.7,"Bar, Spa, WiFi, Restaurant, Pool",26
+Grand Perth Haven,Perth,Australia,Luxury,272,4.3,"Spa, WiFi, Gym, Parking, Bar, Restaurant, Laundry",15
+Park Perth Comfort,Perth,Australia,Luxury,203,4.1,"Gym, Spa, Laundry, Bar, Room Service, Restaurant, Parking",31
+Royal Brisbane View,Brisbane,Australia,Budget,68,4.4,"Bar, Airport Shuttle, WiFi, Restaurant, Pool, Laundry",12
+Grand Brisbane View,Brisbane,Australia,Resort,236,4.7,"Restaurant, WiFi, Spa, Parking, Pool",48
+Park Brisbane Elite,Brisbane,Australia,Business,96,3.9,"Restaurant, Bar, Room Service, WiFi, Airport Shuttle, Parking, Pool",15
+Park Brisbane Plaza,Brisbane,Australia,Luxury,259,4.1,"Spa, Pool, Bar, Parking, WiFi, Airport Shuttle",31
+Palace Adelaide Luxe,Adelaide,Australia,Budget,60,3.7,"Gym, Airport Shuttle, Bar, Pool, Spa, Parking, Laundry",22
+Villa Adelaide Elite,Adelaide,Australia,Budget,74,3.7,"Room Service, Airport Shuttle, Gym, Parking, Laundry, Pool, Bar",43
+Star Adelaide Elite,Adelaide,Australia,Budget,65,4.8,"Laundry, Room Service, Parking, Gym, WiFi",32
+Hotel Adelaide Luxe,Adelaide,Australia,Heritage,158,4.9,"Airport Shuttle, WiFi, Parking, Spa",37
+Palace Hobart Plaza,Hobart,Australia,Luxury,401,3.9,"Airport Shuttle, Spa, Gym, Room Service",23
+Grand Hobart Central,Hobart,Australia,Budget,72,4.8,"Room Service, Laundry, Gym, Airport Shuttle",50
+Royal Hobart Escape,Hobart,Australia,Business,90,4.1,"Parking, WiFi, Restaurant, Spa, Gym, Room Service",39
+Hotel Hobart Comfort,Hobart,Australia,Resort,352,4.8,"Airport Shuttle, Bar, Room Service, Restaurant",7
+Villa Wellington Elite,Wellington,New Zealand,Boutique,108,3.7,"Spa, Parking, Pool, Bar, Laundry, Restaurant",49
+Hotel Wellington Escape,Wellington,New Zealand,Budget,47,3.6,"Bar, Room Service, Parking, Restaurant, Airport Shuttle, WiFi",35
+City Wellington Plaza,Wellington,New Zealand,Heritage,136,3.8,"Pool, Laundry, Airport Shuttle, Parking, Gym, WiFi, Restaurant",15
+Grand Wellington Elite,Wellington,New Zealand,Boutique,126,3.9,"Room Service, Bar, Airport Shuttle, Spa, Parking",46
+Le Christchurch Luxe,Christchurch,New Zealand,Luxury,232,4.1,"Bar, Room Service, Parking, Spa, Gym, Restaurant",13
+Royal Christchurch Haven,Christchurch,New Zealand,Boutique,147,3.7,"Room Service, Gym, Parking, Bar, Restaurant, Laundry",16
+Royal Christchurch Elite,Christchurch,New Zealand,Budget,37,4.2,"Gym, Spa, WiFi, Bar, Laundry, Airport Shuttle",14
+Park Christchurch Plaza,Christchurch,New Zealand,Boutique,138,4.9,"Room Service, Bar, Gym, WiFi, Parking",39
+Villa Galle Haven,Galle,Sri Lanka,Resort,350,4.7,"Bar, Pool, Room Service, WiFi, Parking, Restaurant, Airport Shuttle",24
+Palace Galle View,Galle,Sri Lanka,Luxury,312,4.4,"Laundry, Parking, Spa, Airport Shuttle, Gym",17
+Grand Galle Plaza,Galle,Sri Lanka,Luxury,428,3.8,"Laundry, Parking, WiFi, Bar, Gym, Spa",14
+Palace Galle Escape,Galle,Sri Lanka,Heritage,209,4.0,"Parking, Pool, Spa, Bar, Room Service, Airport Shuttle, Restaurant",23
+Palace Kandy Oasis,Kandy,Sri Lanka,Budget,67,4.0,"Pool, Airport Shuttle, Laundry, WiFi, Spa, Gym",31
+City Kandy Suite,Kandy,Sri Lanka,Budget,78,3.9,"WiFi, Restaurant, Parking, Spa, Room Service, Airport Shuttle, Pool",6
+Royal Kandy Haven,Kandy,Sri Lanka,Luxury,353,4.1,"Spa, WiFi, Pool, Airport Shuttle, Gym, Laundry, Parking",43
+Villa Kandy View,Kandy,Sri Lanka,Heritage,241,5.0,"Bar, Parking, WiFi, Airport Shuttle",21
+Star Ella Central,Ella,Sri Lanka,Budget,50,3.7,"Bar, Airport Shuttle, Laundry, WiFi, Gym, Room Service",38
+Grand Ella Plaza,Ella,Sri Lanka,Heritage,144,4.4,"Parking, Bar, Laundry, Airport Shuttle, Room Service",24
+Villa Ella Comfort,Ella,Sri Lanka,Boutique,145,4.3,"Room Service, Airport Shuttle, Bar, Pool, WiFi, Parking",14
+Hotel Ella Luxe,Ella,Sri Lanka,Resort,396,4.1,"Pool, Gym, WiFi, Spa",27
+Villa Habarana Elite,Habarana,Sri Lanka,Boutique,166,3.5,"Spa, Gym, Parking, Bar",19
+Royal Habarana Luxe,Habarana,Sri Lanka,Boutique,154,3.6,"Airport Shuttle, WiFi, Spa, Parking, Laundry, Restaurant, Bar",35
+Le Habarana Central,Habarana,Sri Lanka,Luxury,233,4.7,"Laundry, Spa, Gym, Bar, Room Service",6
+Royal Habarana Haven,Habarana,Sri Lanka,Luxury,496,4.7,"Parking, Pool, Laundry, Airport Shuttle, Restaurant",5
+Hotel Mirissa Luxe,Mirissa,Sri Lanka,Resort,181,4.9,"Bar, Gym, Room Service, Laundry, WiFi, Pool, Parking",29
+Hotel Mirissa Plaza,Mirissa,Sri Lanka,Business,130,3.7,"Room Service, Bar, Restaurant, Laundry, Parking",7
+Villa Mirissa Suite,Mirissa,Sri Lanka,Luxury,259,4.5,"Spa, Parking, Airport Shuttle, Gym, Laundry, Pool, WiFi",35
+Villa Mirissa Elite,Mirissa,Sri Lanka,Heritage,221,4.2,"Pool, Gym, Airport Shuttle, Spa",49

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feno AI Travel Planner ✈️</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ── HERO HEADER ─────────────────────────────────────────────────── -->
+<header class="hero">
+  <div class="hero-bg-anim"></div>
+  <nav class="navbar">
+    <div class="logo">✈ <span>Feno</span> AI</div>
+    <div class="nav-stats" id="navStats">
+      <span class="stat-pill">🌍 <b id="statDest">111</b> Destinations</span>
+      <span class="stat-pill">🏨 <b id="statHotels">444</b> Hotels</span>
+      <span class="stat-pill">🍽 <b id="statRest">9000+</b> Restaurants</span>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <div class="hero-badge">Powered by RAG · FAISS · Sentence Transformers · Claude AI</div>
+    <h1 class="hero-title">Plan Your Dream Trip<br><span class="gradient-text">with AI That Actually Knows</span></h1>
+    <p class="hero-sub">Unlike generic AI, Feno reads real destination, hotel & restaurant data first — then builds your personalised itinerary. No hallucinations. Just real travel.</p>
+    <div class="hero-chips">
+      <span class="chip" onclick="fillExample('quiet beach vacation Bali')">🏖 Bali Beach</span>
+      <span class="chip" onclick="fillExample('cultural history Europe museums')">🏛 Europe Culture</span>
+      <span class="chip" onclick="fillExample('adventure trekking mountains Nepal')">🏔 Nepal Trek</span>
+      <span class="chip" onclick="fillExample('romantic weekend Paris food wine')">🥂 Paris Romance</span>
+      <span class="chip" onclick="fillExample('budget backpacking Southeast Asia')">🎒 SEA Backpack</span>
+    </div>
+  </div>
+</header>
+
+<!-- ── PLANNER FORM ─────────────────────────────────────────────────── -->
+<section class="planner-section">
+  <div class="container">
+
+    <!-- RAG EXPLAINER BANNER -->
+    <div class="rag-banner">
+      <div class="rag-step">
+        <div class="rag-icon">🧠</div>
+        <div>
+          <b>1. Vectorize</b>
+          <p>Sentence Transformer converts your query to a vector</p>
+        </div>
+      </div>
+      <div class="rag-arrow">→</div>
+      <div class="rag-step">
+        <div class="rag-icon">⚡</div>
+        <div>
+          <b>2. FAISS Search</b>
+          <p>Semantic similarity search over 111 destinations</p>
+        </div>
+      </div>
+      <div class="rag-arrow">→</div>
+      <div class="rag-step">
+        <div class="rag-icon">📋</div>
+        <div>
+          <b>3. Augment</b>
+          <p>Real hotels & restaurants stuffed into prompt</p>
+        </div>
+      </div>
+      <div class="rag-arrow">→</div>
+      <div class="rag-step">
+        <div class="rag-icon">✨</div>
+        <div>
+          <b>4. Generate</b>
+          <p>Claude AI builds grounded itinerary from real data</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORM CARD -->
+    <div class="form-card" id="formCard">
+      <h2 class="form-title">🗺️ Tell us your dream trip</h2>
+      <form id="plannerForm">
+
+        <!-- Query -->
+        <div class="form-group full">
+          <label>✍️ Describe your ideal trip</label>
+          <div class="input-wrap">
+            <textarea id="query" name="query" rows="2"
+              placeholder='e.g. "I want a quiet beach holiday with great seafood and sunsets"'
+              required></textarea>
+          </div>
+          <div class="search-results" id="searchResults"></div>
+        </div>
+
+        <div class="form-row">
+          <!-- Days -->
+          <div class="form-group">
+            <label>📅 Duration (days)</label>
+            <div class="num-input">
+              <button type="button" onclick="change('days',-1)">−</button>
+              <input type="number" id="days" name="days" value="5" min="1" max="30" readonly>
+              <button type="button" onclick="change('days',1)">+</button>
+            </div>
+          </div>
+
+          <!-- Budget -->
+          <div class="form-group">
+            <label>💰 Total Budget (USD)</label>
+            <div class="num-input">
+              <button type="button" onclick="change('budget',-100)">−</button>
+              <input type="number" id="budget" name="budget" value="1500" min="100" max="50000" step="100" readonly>
+              <button type="button" onclick="change('budget',100)">+</button>
+            </div>
+          </div>
+
+          <!-- Travelers -->
+          <div class="form-group">
+            <label>👥 Travelers</label>
+            <div class="num-input">
+              <button type="button" onclick="change('travelers',-1)">−</button>
+              <input type="number" id="travelers" name="travelers" value="2" min="1" max="20" readonly>
+              <button type="button" onclick="change('travelers',1)">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Style Pills -->
+        <div class="form-group full">
+          <label>🎨 Travel Style</label>
+          <div class="style-pills" id="stylePills">
+            <span class="style-pill active" data-val="relaxed">😌 Relaxed</span>
+            <span class="style-pill" data-val="adventure">🧗 Adventure</span>
+            <span class="style-pill" data-val="cultural">🏛 Cultural</span>
+            <span class="style-pill" data-val="luxury">💎 Luxury</span>
+            <span class="style-pill" data-val="budget">🎒 Budget</span>
+            <span class="style-pill" data-val="romantic">🌹 Romantic</span>
+            <span class="style-pill" data-val="family">👨‍👩‍👧 Family</span>
+            <span class="style-pill" data-val="solo">🧍 Solo</span>
+          </div>
+        </div>
+
+        <!-- Interests -->
+        <div class="form-group full">
+          <label>🎯 Special Interests <span class="optional">(optional)</span></label>
+          <input type="text" id="interests" name="interests"
+            placeholder="e.g. photography, local food, ancient temples, nightlife…">
+        </div>
+
+        <button type="submit" class="btn-generate" id="generateBtn">
+          <span class="btn-icon">🚀</span>
+          <span class="btn-text">Generate My Itinerary</span>
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── LOADING STATE ───────────────────────────────────────────────── -->
+<div class="loading-overlay" id="loadingOverlay" style="display:none">
+  <div class="loading-card">
+    <div class="loading-globe">🌍</div>
+    <h3>Feno AI is planning your trip…</h3>
+    <div class="loading-steps">
+      <div class="ls" id="ls1">🧠 Vectorising your query with Sentence Transformer…</div>
+      <div class="ls" id="ls2">⚡ Running FAISS semantic search over destinations…</div>
+      <div class="ls" id="ls3">📋 Augmenting context with real hotels & restaurants…</div>
+      <div class="ls" id="ls4">✨ Generating your personalised itinerary with Claude AI…</div>
+    </div>
+    <div class="loading-bar"><div class="loading-progress" id="loadingProgress"></div></div>
+  </div>
+</div>
+
+<!-- ── RESULTS ─────────────────────────────────────────────────────── -->
+<section class="results-section" id="resultsSection" style="display:none">
+  <div class="container">
+
+    <!-- Trip Header -->
+    <div class="trip-header" id="tripHeader"></div>
+
+    <!-- RAG Evidence (what was retrieved) -->
+    <div class="rag-evidence" id="ragEvidence"></div>
+
+    <!-- Main Grid -->
+    <div class="results-grid">
+      <!-- Left: Itinerary -->
+      <div class="itinerary-col" id="itineraryCol"></div>
+
+      <!-- Right: Sidebar -->
+      <div class="sidebar-col">
+        <div id="budgetCard"></div>
+        <div id="hotelCard"></div>
+        <div id="packingCard"></div>
+        <div id="phrasesCard"></div>
+        <div id="uniqueCard"></div>
+      </div>
+    </div>
+
+    <div class="action-bar">
+      <button class="btn-secondary" onclick="printItinerary()">🖨️ Print / Save PDF</button>
+      <button class="btn-secondary" onclick="resetForm()">🔄 Plan Another Trip</button>
+      <button class="btn-secondary" onclick="copyJSON()">📋 Copy Raw JSON</button>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURES SECTION ────────────────────────────────────────────── -->
+<section class="features-section">
+  <div class="container">
+    <h2 class="section-title">What makes Feno AI different?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feat-icon">🚫🎭</div>
+        <h3>Zero Hallucination</h3>
+        <p>Every hotel and restaurant in your itinerary is from real CSV data — not invented by AI.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">🔢</div>
+        <h3>Semantic Understanding</h3>
+        <p>"Quiet beach vibe" matches Bali even if "Bali" isn't mentioned. FAISS understands meaning.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">💰</div>
+        <h3>Real Budget Breakdown</h3>
+        <p>Budget split across accommodation, food, activities and transport — all calculated from data.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">🎒</div>
+        <h3>Smart Packing Lists</h3>
+        <p>AI generates destination-specific packing suggestions based on weather and activities.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">🗣️</div>
+        <h3>Local Phrases</h3>
+        <p>Get useful phrases in the local language so you blend in like a local traveller.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">🌟</div>
+        <h3>Hidden Gem Experiences</h3>
+        <p>AI surfaces unique experiences that aren't in standard travel guides — truly personalised.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Feno AI Travel Planner · Built with ❤️ · RAG + FAISS + Claude AI · DSU GenAI Project 2025</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
